@@ -1,0 +1,21 @@
+# Real-Time Anomaly Detection Requirements
+# Core dependencies
+torch>=1.9.0
+torchvision>=0.10.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+flask>=2.0.0
+flask-cors>=3.0.0
+
+# AI/ML dependencies
+scikit-learn>=1.0.0
+matplotlib>=3.5.0
+
+# Video processing
+pillow>=8.3.0
+
+# Optional: GPU acceleration
+# torch-cuda>=1.9.0  # Uncomment if you have CUDA
+
+# Optional: Better performance
+# opencv-python-headless>=4.5.0  # For servers without GUI 

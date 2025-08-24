@@ -1,0 +1,27 @@
+# CCTV Video Analysis System Dependencies
+# Core ML and Computer Vision
+torch>=1.9.0
+torchvision>=0.10.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+Pillow>=8.3.0
+
+# YOLO Object Detection
+ultralytics>=8.0.0
+
+# Web Framework
+Flask>=2.0.0
+Flask-CORS>=3.0.0
+
+# Data Processing
+scikit-learn>=1.0.0
+matplotlib>=3.5.0
+pandas>=1.3.0
+
+# Utilities
+python-dateutil>=2.8.0
+requests>=2.25.0
+
+# Optional: GPU Support (uncomment if you have CUDA)
+# torch>=1.9.0+cu111 -f https://download.pytorch.org/whl/torch_stable.html
+# torchvision>=0.10.0+cu111 -f https://download.pytorch.org/whl/torch_stable.html 

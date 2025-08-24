@@ -1,0 +1,46 @@
+# Enhanced Real-Time Video Analysis System Dependencies
+
+# Core ML and Computer Vision
+torch>=1.9.0
+torchvision>=0.10.0
+opencv-python>=4.5.0
+numpy>=1.21.0
+Pillow>=8.3.0
+
+# YOLO Object Detection
+ultralytics>=8.0.0
+
+# Web Framework
+Flask>=2.0.0
+Flask-CORS>=3.0.0
+
+# Data Processing
+scikit-learn>=1.0.0
+matplotlib>=3.5.0
+pandas>=1.3.0
+
+# Utilities
+python-dateutil>=2.8.0
+requests>=2.25.0
+
+# Real-time Processing
+opencv-contrib-python>=4.5.0  # For advanced OpenCV features
+imutils>=0.5.4  # For image processing utilities
+
+# Video Processing
+ffmpeg-python>=0.2.0  # For video format handling
+moviepy>=1.0.3  # For video editing and processing
+
+# Performance and Monitoring
+psutil>=5.8.0  # For system monitoring
+memory-profiler>=0.60.0  # For memory usage tracking
+
+# Optional: GPU Support (uncomment if you have CUDA)
+# torch>=1.9.0+cu111 -f https://download.pytorch.org/whl/torch_stable.html
+# torchvision>=0.10.0+cu111 -f https://download.pytorch.org/whl/torch_stable.html
+
+# Development and Testing
+pytest>=6.2.0
+pytest-cov>=2.12.0
+black>=21.7b0  # Code formatting
+flake8>=3.9.0  # Linting 
